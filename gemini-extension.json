@@ -1,0 +1,13 @@
+{
+  "name": "bivywise",
+  "version": "1.0.1",
+  "description": "Compare 2,002 European outdoor, hiking, bivouac, ultralight trekking, mountaineering, avalanche safety & ski-touring gear items (ISO 23537 comfort, ASTM F3340 R-Value) and calculate 7-slot trek packs under a target EUR budget.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "bivywise": {
+      "description": "Read-only BivyWise MCP server (search_gear, compare_gear, solve_expedition_pack, inspect_product) over 2,002 verified European outdoor & alpine gear items.",
+      "httpUrl": "https://bivywise.com/api/mcp",
+      "timeout": 30000
+    }
+  }
+}

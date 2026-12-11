@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.flutessources/bivywise-mcp",
+  "title": "BivyWise — Outdoor Gear Comparator & Trek Pack Solver",
+  "description": "Compare 1,801 verified European hiking, bivouac & mountaineering items (ISO 23537 / ASTM F3340), solve 7-slot trek packs under budget, and check live prices.",
+  "repository": {
+    "url": "https://github.com/flutessources/bivywise-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://bivywise.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bivywise.com/api/mcp"
+    }
+  ]
+}
